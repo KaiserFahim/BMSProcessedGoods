@@ -1,0 +1,15 @@
+name: BMSProcessedGoods
+version: 1.0.0
+main: bms.processed.BMSProcessedGoods
+api-version: '26.2'
+depend:
+- PixelProfiler
+- MythicMobs
+softdepend:
+- SellGUI
+commands:
+  bmsgoodsadmin:
+    permission: bms.goods.admin
+permissions:
+  bms.goods.admin:
+    default: op

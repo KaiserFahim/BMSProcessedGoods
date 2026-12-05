@@ -1,0 +1,871 @@
+products:
+  apple_turnover:
+    custom-id: bms_processed_apple_turnover
+    name: '&fApple Turnover'
+    sell-price: 48
+    group: cooking_sweets
+  bacon_eggs:
+    custom-id: bms_processed_bacon_eggs
+    name: '&fBacon and Eggs'
+    sell-price: 14
+    group: cooking_meals
+  beef_kebab:
+    custom-id: bms_processed_beef_kebab
+    name: '&fBeef Kebab'
+    sell-price: 12
+    group: cooking_meals
+  beef_sandwich:
+    custom-id: bms_processed_beef_sandwich
+    name: '&fBurger'
+    sell-price: 24
+    group: cooking_meals
+  berry_milk:
+    custom-id: bms_processed_berry_milk
+    name: '&fBerry Milk'
+    sell-price: 18
+    group: cooking_sweets
+  brownie:
+    custom-id: bms_processed_brownie
+    name: '&fBrownie'
+    sell-price: 24
+    group: cooking_sweets
+  candy_apple:
+    custom-id: bms_processed_candy_apple
+    name: '&fCandy Apple'
+    sell-price: 38
+    group: cooking_sweets
+  chicken_kebab:
+    custom-id: bms_processed_chicken_kebab
+    name: '&fChicken Kebab'
+    sell-price: 8
+    group: cooking_meals
+  chicken_sandwich:
+    custom-id: bms_processed_chicken_sandwich
+    name: '&fChicken Sandwich'
+    sell-price: 20
+    group: cooking_meals
+  chocolate_bar:
+    custom-id: bms_processed_chocolate_bar
+    name: '&fChocolate Bar'
+    sell-price: 14
+    group: cooking_sweets
+  chocolate_milk:
+    custom-id: bms_processed_chocolate_milk
+    name: '&fChocolate Milk'
+    sell-price: 22
+    group: cooking_sweets
+  cod_sandwich:
+    custom-id: bms_processed_cod_sandwich
+    name: '&fCod Sandwich'
+    sell-price: 30
+    group: cooking_meals
+  cod_sushi:
+    custom-id: bms_processed_cod_sushi
+    name: '&fCod Sushi'
+    sell-price: 20
+    group: cooking_meals
+  cotton_candy:
+    custom-id: bms_processed_cotton_candy
+    name: '&fCotton Candy'
+    sell-price: 16
+    group: cooking_sweets
+  donut:
+    custom-id: bms_processed_donut
+    name: '&fDonut'
+    sell-price: 20
+    group: cooking_sweets
+  egg_basket:
+    custom-id: bms_processed_egg_basket
+    name: '&fEggies in a Basket'
+    sell-price: 22
+    group: cooking_meals
+  fish_chips:
+    custom-id: bms_processed_fish_chips
+    name: '&fFish n Chips'
+    sell-price: 26
+    group: cooking_meals
+  fruit_salad:
+    custom-id: bms_processed_fruit_salad
+    name: '&fFruit Salad'
+    sell-price: 12
+    group: cooking_sweets
+  glazed_ham:
+    custom-id: bms_processed_glazed_ham
+    name: '&fGlazed Ham'
+    sell-price: 42
+    group: cooking_meals
+  ham_sandwich:
+    custom-id: bms_processed_ham_sandwich
+    name: '&fHam Sandwich'
+    sell-price: 24
+    group: cooking_meals
+  lollipop:
+    custom-id: bms_processed_lollipop
+    name: '&fLollipop'
+    sell-price: 8
+    group: cooking_sweets
+  milk_steak:
+    custom-id: bms_processed_milk_steak
+    name: '&fMilk Steak'
+    sell-price: 20
+    group: cooking_meals
+  pancakes:
+    custom-id: bms_processed_pancakes
+    name: '&fPancakes'
+    sell-price: 48
+    group: cooking_sweets
+  porkchop_applesauce:
+    custom-id: bms_processed_porkchop_applesauce
+    name: '&fPorkchops with Applesauce'
+    sell-price: 42
+    group: cooking_meals
+  salmon_sandwich:
+    custom-id: bms_processed_salmon_sandwich
+    name: '&fSalmon Sandwich'
+    sell-price: 36
+    group: cooking_meals
+  salmon_sushi:
+    custom-id: bms_processed_salmon_sushi
+    name: '&fSalmon Sushi'
+    sell-price: 26
+    group: cooking_meals
+  steak_eggs:
+    custom-id: bms_processed_steak_eggs
+    name: '&fSteak and Eggs'
+    sell-price: 14
+    group: cooking_meals
+  lrd_tea:
+    custom-id: bms_processed_lrd_tea
+    name: '&fTea'
+    sell-price: 12
+    group: brewery_tea
+  lrd_blacktea:
+    custom-id: bms_processed_lrd_blacktea
+    name: '&fBlack Tea'
+    sell-price: 12
+    group: brewery_tea
+  lrd_greentea:
+    custom-id: bms_processed_lrd_greentea
+    name: '&fGreen Tea'
+    sell-price: 12
+    group: brewery_tea
+  lrd_oolongtea:
+    custom-id: bms_processed_lrd_oolongtea
+    name: '&fOolong Tea'
+    sell-price: 12
+    group: brewery_tea
+  lrd_chai:
+    custom-id: bms_processed_lrd_chai
+    name: '&fChai'
+    sell-price: 12
+    group: brewery_tea
+  lrd_herbaltea:
+    custom-id: bms_processed_lrd_herbaltea
+    name: '&fHerbal Tea'
+    sell-price: 12
+    group: brewery_tea
+  lrd_rooibostea:
+    custom-id: bms_processed_lrd_rooibostea
+    name: '&fRooibos Tea'
+    sell-price: 12
+    group: brewery_tea
+  lrd_whitetea:
+    custom-id: bms_processed_lrd_whitetea
+    name: '&fWhite Tea'
+    sell-price: 12
+    group: brewery_tea
+  lrd_blossomtea:
+    custom-id: bms_processed_lrd_blossomtea
+    name: '&fBlossom Tea'
+    sell-price: 16
+    group: brewery_tea
+  lrd_lilactea:
+    custom-id: bms_processed_lrd_lilactea
+    name: '&fLilac Tea'
+    sell-price: 16
+    group: brewery_tea
+  lrd_rosehiptea:
+    custom-id: bms_processed_lrd_rosehiptea
+    name: '&fRosehip Tea'
+    sell-price: 16
+    group: brewery_tea
+  lrd_withertea:
+    custom-id: bms_processed_lrd_withertea
+    name: '&fWither Tea'
+    sell-price: 45
+    group: brewery_tea
+  lrd_dandeliontea:
+    custom-id: bms_processed_lrd_dandeliontea
+    name: '&fDandelion Tea'
+    sell-price: 12
+    group: brewery_tea
+  lrd_wheatbeer:
+    custom-id: bms_processed_lrd_wheatbeer
+    name: '&fWheatbeer'
+    sell-price: 30
+    group: brewery_spirits
+  lrd_meadowmead:
+    custom-id: bms_processed_lrd_meadowmead
+    name: '&fMeadowMead'
+    sell-price: 50
+    group: brewery_spirits
+  lrd_moonshine:
+    custom-id: bms_processed_lrd_moonshine
+    name: '&fMoonshine'
+    sell-price: 42
+    group: brewery_spirits
+  lrd_potatovodka:
+    custom-id: bms_processed_lrd_potatovodka
+    name: '&fPotato Vodka'
+    sell-price: 40
+    group: brewery_spirits
+  lrd_applevodka:
+    custom-id: bms_processed_lrd_applevodka
+    name: '&fApple Vodka'
+    sell-price: 75
+    group: brewery_spirits
+  lrd_redwine:
+    custom-id: bms_processed_lrd_redwine
+    name: '&fRed Wine'
+    sell-price: 24
+    group: brewery_wine
+  lrd_whitewine:
+    custom-id: bms_processed_lrd_whitewine
+    name: '&fWhite Wine'
+    sell-price: 28
+    group: brewery_wine
+  lrd_melonwine:
+    custom-id: bms_processed_lrd_melonwine
+    name: '&fMelon Wine'
+    sell-price: 26
+    group: brewery_wine
+  lrd_applewine:
+    custom-id: bms_processed_lrd_applewine
+    name: '&fApple Wine'
+    sell-price: 42
+    group: brewery_wine
+  lrd_pumpkinwine:
+    custom-id: bms_processed_lrd_pumpkinwine
+    name: '&fPumpkin Wine'
+    sell-price: 34
+    group: brewery_wine
+  lrd_sweetvermouth:
+    custom-id: bms_processed_lrd_sweetvermouth
+    name: '&fSweet Vermouth'
+    sell-price: 40
+    group: brewery_wine
+  lrd_dryvermouth:
+    custom-id: bms_processed_lrd_dryvermouth
+    name: '&fDry Vermouth'
+    sell-price: 44
+    group: brewery_wine
+  lrd_melonvermouth:
+    custom-id: bms_processed_lrd_melonvermouth
+    name: '&fMelon Vermouth'
+    sell-price: 42
+    group: brewery_wine
+  lrd_applevermouth:
+    custom-id: bms_processed_lrd_applevermouth
+    name: '&fApple Vermouth'
+    sell-price: 58
+    group: brewery_wine
+  lrd_pumpkinvermouth:
+    custom-id: bms_processed_lrd_pumpkinvermouth
+    name: '&fPumpkin Vermouth'
+    sell-price: 50
+    group: brewery_wine
+  lrd_applecider:
+    custom-id: bms_processed_lrd_applecider
+    name: '&fApple Cider'
+    sell-price: 42
+    group: brewery_wine
+  lrd_meloncider:
+    custom-id: bms_processed_lrd_meloncider
+    name: '&fMelon Cider'
+    sell-price: 28
+    group: brewery_wine
+  lrd_sweetberrycider:
+    custom-id: bms_processed_lrd_sweetberrycider
+    name: '&fSweetberry Cider'
+    sell-price: 24
+    group: brewery_wine
+  lrd_applebrandy:
+    custom-id: bms_processed_lrd_applebrandy
+    name: '&fApple Brandy'
+    sell-price: 70
+    group: brewery_spirits
+  lrd_melonbrandy:
+    custom-id: bms_processed_lrd_melonbrandy
+    name: '&fMelon Brandy'
+    sell-price: 56
+    group: brewery_spirits
+  lrd_sweetberrybrandy:
+    custom-id: bms_processed_lrd_sweetberrybrandy
+    name: '&fSweetberry Brandy'
+    sell-price: 52
+    group: brewery_spirits
+  lrd_netherwartwine:
+    custom-id: bms_processed_lrd_netherwartwine
+    name: '&fNetherwart Wine'
+    sell-price: 32
+    group: brewery_wine
+  lrd_tequila:
+    custom-id: bms_processed_lrd_tequila
+    name: '&fTequila'
+    sell-price: 50
+    group: brewery_spirits
+  lrd_torchedwhiskey:
+    custom-id: bms_processed_lrd_torchedwhiskey
+    name: '&fTorched Whiskey'
+    sell-price: 80
+    group: brewery_spirits
+  lrd_gin:
+    custom-id: bms_processed_lrd_gin
+    name: '&fGin'
+    sell-price: 65
+    group: brewery_spirits
+  lrd_cavegin:
+    custom-id: bms_processed_lrd_cavegin
+    name: '&fCave Gin'
+    sell-price: 70
+    group: brewery_spirits
+  lrd_absinthe:
+    custom-id: bms_processed_lrd_absinthe
+    name: '&fAbsinthe'
+    sell-price: 85
+    group: brewery_spirits
+  lrd_rum:
+    custom-id: bms_processed_lrd_rum
+    name: '&fRum'
+    sell-price: 55
+    group: brewery_spirits
+  lrd_bourbon:
+    custom-id: bms_processed_lrd_bourbon
+    name: '&fBourbon'
+    sell-price: 80
+    group: brewery_spirits
+  BTB_Potion-Dilute-Savage:
+    custom-id: bms_processed_btb_potion_dilute_savage
+    name: Dilute Savage Potion
+    sell-price: 170
+    group: potions_dilute
+  BTB_Potion-Moderate-Savage:
+    custom-id: bms_processed_btb_potion_moderate_savage
+    name: Moderate Savage Potion
+    sell-price: 300
+    group: potions_moderate
+  BTB_Potion-Intense-Savage:
+    custom-id: bms_processed_btb_potion_intense_savage
+    name: Intense Savage Potion
+    sell-price: 490
+    group: potions_intense
+  BTB_Potion-Dilute-Bouncy:
+    custom-id: bms_processed_btb_potion_dilute_bouncy
+    name: Dilute Bouncy Potion
+    sell-price: 800
+    group: potions_dilute
+  BTB_Potion-Moderate-Bouncy:
+    custom-id: bms_processed_btb_potion_moderate_bouncy
+    name: Moderate Bouncy Potion
+    sell-price: 1330
+    group: potions_moderate
+  BTB_Potion-Intense-Bouncy:
+    custom-id: bms_processed_btb_potion_intense_bouncy
+    name: Intense Bouncy Potion
+    sell-price: 1400
+    group: potions_intense
+  BTB_Potion-Dilute-Vulnerable:
+    custom-id: bms_processed_btb_potion_dilute_vulnerable
+    name: Dilute Vulnerable Potion
+    sell-price: 215
+    group: potions_dilute
+  BTB_Potion-Moderate-Vulnerable:
+    custom-id: bms_processed_btb_potion_moderate_vulnerable
+    name: Moderate Vulnerable Potion
+    sell-price: 380
+    group: potions_moderate
+  BTB_Potion-Intense-Vulnerable:
+    custom-id: bms_processed_btb_potion_intense_vulnerable
+    name: Intense Vulnerable Potion
+    sell-price: 570
+    group: potions_intense
+  BTB_Potion-Dilute-Goldilock:
+    custom-id: bms_processed_btb_potion_dilute_goldilock
+    name: Dilute Goldilock Potion
+    sell-price: 170
+    group: potions_dilute
+  BTB_Potion-Moderate-Goldilock:
+    custom-id: bms_processed_btb_potion_moderate_goldilock
+    name: Moderate Goldilock Potion
+    sell-price: 360
+    group: potions_moderate
+  BTB_Potion-Intense-Goldilock:
+    custom-id: bms_processed_btb_potion_intense_goldilock
+    name: Intense Goldilock Potion
+    sell-price: 890
+    group: potions_intense
+  BTB_Potion-Dilute-Shade:
+    custom-id: bms_processed_btb_potion_dilute_shade
+    name: Dilute Shade Potion
+    sell-price: 215
+    group: potions_dilute
+  BTB_Potion-Moderate-Shade:
+    custom-id: bms_processed_btb_potion_moderate_shade
+    name: Moderate Shade Potion
+    sell-price: 340
+    group: potions_moderate
+  BTB_Potion-Intense-Shade:
+    custom-id: bms_processed_btb_potion_intense_shade
+    name: Intense Shade Potion
+    sell-price: 575
+    group: potions_intense
+  BTB_Potion-Dilute-Bombastic:
+    custom-id: bms_processed_btb_potion_dilute_bombastic
+    name: Dilute Bombastic Potion
+    sell-price: 450
+    group: potions_dilute
+  BTB_Potion-Moderate-Bombastic:
+    custom-id: bms_processed_btb_potion_moderate_bombastic
+    name: Moderate Bombastic Potion
+    sell-price: 635
+    group: potions_moderate
+  BTB_Potion-Intense-Bombastic:
+    custom-id: bms_processed_btb_potion_intense_bombastic
+    name: Intense Bombastic Potion
+    sell-price: 775
+    group: potions_intense
+  BTB_Potion-Dilute-Luminous:
+    custom-id: bms_processed_btb_potion_dilute_luminous
+    name: Dilute Luminous Potion
+    sell-price: 350
+    group: potions_dilute
+  BTB_Potion-Moderate-Luminous:
+    custom-id: bms_processed_btb_potion_moderate_luminous
+    name: Moderate Luminous Potion
+    sell-price: 635
+    group: potions_moderate
+  BTB_Potion-Intense-Luminous:
+    custom-id: bms_processed_btb_potion_intense_luminous
+    name: Intense Luminous Potion
+    sell-price: 700
+    group: potions_intense
+  BTB_Potion-Dilute-Aqueous:
+    custom-id: bms_processed_btb_potion_dilute_aqueous
+    name: Dilute Aqueous Potion
+    sell-price: 385
+    group: potions_dilute
+  BTB_Potion-Moderate-Aqueous:
+    custom-id: bms_processed_btb_potion_moderate_aqueous
+    name: Moderate Aqueous Potion
+    sell-price: 515
+    group: potions_moderate
+  BTB_Potion-Intense-Aqueous:
+    custom-id: bms_processed_btb_potion_intense_aqueous
+    name: Intense Aqueous Potion
+    sell-price: 745
+    group: potions_intense
+  BTB_Potion-Dilute-Ifrit:
+    custom-id: bms_processed_btb_potion_dilute_ifrit
+    name: Dilute Ifrit Potion
+    sell-price: 575
+    group: potions_dilute
+  BTB_Potion-Moderate-Ifrit:
+    custom-id: bms_processed_btb_potion_moderate_ifrit
+    name: Moderate Ifrit Potion
+    sell-price: 680
+    group: potions_moderate
+  BTB_Potion-Intense-Ifrit:
+    custom-id: bms_processed_btb_potion_intense_ifrit
+    name: Intense Ifrit Potion
+    sell-price: 810
+    group: potions_intense
+  BTB_Potion-Dilute-Neurotoxin:
+    custom-id: bms_processed_btb_potion_dilute_neurotoxin
+    name: Dilute Neurotoxin Potion
+    sell-price: 320
+    group: potions_dilute
+  BTB_Potion-Moderate-Neurotoxin:
+    custom-id: bms_processed_btb_potion_moderate_neurotoxin
+    name: Moderate Neurotoxin Potion
+    sell-price: 660
+    group: potions_moderate
+  BTB_Potion-Intense-Neurotoxin:
+    custom-id: bms_processed_btb_potion_intense_neurotoxin
+    name: Intense Neurotoxin Potion
+    sell-price: 830
+    group: potions_intense
+  BTB_Potion-Dilute-Hemostasis:
+    custom-id: bms_processed_btb_potion_dilute_hemostasis
+    name: Dilute Hemostasis Potion
+    sell-price: 330
+    group: potions_dilute
+  BTB_Potion-Moderate-Hemostasis:
+    custom-id: bms_processed_btb_potion_moderate_hemostasis
+    name: Moderate Hemostasis Potion
+    sell-price: 395
+    group: potions_moderate
+  BTB_Potion-Intense-Hemostasis:
+    custom-id: bms_processed_btb_potion_intense_hemostasis
+    name: Intense Hemostasis Potion
+    sell-price: 925
+    group: potions_intense
+  BTB_Potion-Elixirial-Savage:
+    custom-id: bms_processed_btb_potion_elixirial_savage
+    name: Elixirial Savage Potion
+    sell-price: 990
+    group: potions_elixirial
+  BTB_Potion-Elixirial-Bouncy:
+    custom-id: bms_processed_btb_potion_elixirial_bouncy
+    name: Elixirial Bouncy Potion
+    sell-price: 1900
+    group: potions_elixirial
+  BTB_Potion-Elixirial-Vulnerable:
+    custom-id: bms_processed_btb_potion_elixirial_vulnerable
+    name: Elixirial Vulnerable Potion
+    sell-price: 1070
+    group: potions_elixirial
+  BTB_Potion-Elixirial-Goldilock:
+    custom-id: bms_processed_btb_potion_elixirial_goldilock
+    name: Elixirial Goldilock Potion
+    sell-price: 1390
+    group: potions_elixirial
+  BTB_Potion-Elixirial-Shade:
+    custom-id: bms_processed_btb_potion_elixirial_shade
+    name: Elixirial Shade Potion
+    sell-price: 1080
+    group: potions_elixirial
+  BTB_Potion-Elixirial-Bombastic:
+    custom-id: bms_processed_btb_potion_elixirial_bombastic
+    name: Elixirial Bombastic Potion
+    sell-price: 1280
+    group: potions_elixirial
+  BTB_Potion-Elixirial-Luminous:
+    custom-id: bms_processed_btb_potion_elixirial_luminous
+    name: Elixirial Luminous Potion
+    sell-price: 1200
+    group: potions_elixirial
+  BTB_Potion-Elixirial-Aqueous:
+    custom-id: bms_processed_btb_potion_elixirial_aqueous
+    name: Elixirial Aqueous Potion
+    sell-price: 1250
+    group: potions_elixirial
+  BTB_Potion-Elixirial-Ifrit:
+    custom-id: bms_processed_btb_potion_elixirial_ifrit
+    name: Elixirial Ifrit Potion
+    sell-price: 1310
+    group: potions_elixirial
+  BTB_Potion-Elixirial-Neurotoxin:
+    custom-id: bms_processed_btb_potion_elixirial_neurotoxin
+    name: Elixirial Neurotoxin Potion
+    sell-price: 1330
+    group: potions_elixirial
+  BTB_Potion-Elixirial-Hemostasis:
+    custom-id: bms_processed_btb_potion_elixirial_hemostasis
+    name: Elixirial Hemostasis Potion
+    sell-price: 1430
+    group: potions_elixirial
+  BTB_Potion-Dilute-Obeseus:
+    custom-id: bms_processed_btb_potion_dilute_obeseus
+    name: Dilute Obeseus Potion
+    sell-price: 250
+    group: potions_dilute
+  BTB_Potion-Moderate-Obeseus:
+    custom-id: bms_processed_btb_potion_moderate_obeseus
+    name: Moderate Obeseus Potion
+    sell-price: 450
+    group: potions_moderate
+  BTB_Potion-Intense-Obeseus:
+    custom-id: bms_processed_btb_potion_intense_obeseus
+    name: Intense Obeseus Potion
+    sell-price: 700
+    group: potions_intense
+  BTB_Potion-Elixirial-Obeseus:
+    custom-id: bms_processed_btb_potion_elixirial_obeseus
+    name: Elixirial Obeseus Potion
+    sell-price: 1200
+    group: potions_elixirial
+  BTB_Potion-Elixirial-Purifying:
+    custom-id: bms_processed_btb_potion_elixirial_purifying
+    name: Elixirial Purifying Potion
+    sell-price: 1000
+    group: potions_elixirial
+  FAF_Amethyst_Bow:
+    custom-id: bms_processed_faf_amethyst_bow
+    name: '&dAmethyst Bow'
+    sell-price: 420
+    group: smith_amethyst
+  FAF_Amethyst_Crossbow:
+    custom-id: bms_processed_faf_amethyst_crossbow
+    name: '&dAmethyst Crossbow'
+    sell-price: 420
+    group: smith_amethyst
+  FAF_Amethyst_Hammer:
+    custom-id: bms_processed_faf_amethyst_hammer
+    name: '&dAmethyst Hammer'
+    sell-price: 420
+    group: smith_amethyst
+  FAF_Amethyst_Helmet:
+    custom-id: bms_processed_faf_amethyst_helmet
+    name: '&dAmethyst Helmet'
+    sell-price: 420
+    group: smith_amethyst
+  FAF_Amethyst_Hoe:
+    custom-id: bms_processed_faf_amethyst_hoe
+    name: '&dAmethyst Hoe'
+    sell-price: 420
+    group: smith_amethyst
+  FAF_Amethyst_Pickaxe:
+    custom-id: bms_processed_faf_amethyst_pickaxe
+    name: '&dAmethyst Pickaxe'
+    sell-price: 420
+    group: smith_amethyst
+  FAF_Amethyst_Spear:
+    custom-id: bms_processed_faf_amethyst_spear
+    name: '&dAmethyst Spear'
+    sell-price: 420
+    group: smith_amethyst
+  FAF_Amethyst_Sword:
+    custom-id: bms_processed_faf_amethyst_sword
+    name: '&dAmethyst Sword'
+    sell-price: 420
+    group: smith_amethyst
+  FAF_Amethyst_Chestplate:
+    custom-id: bms_processed_faf_amethyst_chestplate
+    name: '&dAmethyst Chestplate'
+    sell-price: 480
+    group: smith_amethyst
+  FAF_Amethyst_Leggings:
+    custom-id: bms_processed_faf_amethyst_leggings
+    name: '&dAmethyst Leggings'
+    sell-price: 460
+    group: smith_amethyst
+  FAF_Amethyst_Boots:
+    custom-id: bms_processed_faf_amethyst_boots
+    name: '&dAmethyst Boots'
+    sell-price: 400
+    group: smith_amethyst
+  FAF_Black_Iron_Axe:
+    custom-id: bms_processed_faf_black_iron_axe
+    name: '&8Black Iron Axe'
+    sell-price: 1580
+    group: smith_black_iron
+  FAF_Black_Iron_Bow:
+    custom-id: bms_processed_faf_black_iron_bow
+    name: '&8Black Iron Bow'
+    sell-price: 1580
+    group: smith_black_iron
+  FAF_Black_Iron_FishingRod:
+    custom-id: bms_processed_faf_black_iron_fishingrod
+    name: '&8Black Iron Hammer'
+    sell-price: 1580
+    group: smith_black_iron
+  FAF_Black_Iron_Helmet:
+    custom-id: bms_processed_faf_black_iron_helmet
+    name: '&8Black Iron Helmet'
+    sell-price: 1580
+    group: smith_black_iron
+  FAF_Black_Iron_Hoe:
+    custom-id: bms_processed_faf_black_iron_hoe
+    name: '&8Black Iron Hoe'
+    sell-price: 1580
+    group: smith_black_iron
+  FAF_Black_Iron_Pickaxe:
+    custom-id: bms_processed_faf_black_iron_pickaxe
+    name: '&8Black Iron Pickaxe'
+    sell-price: 1580
+    group: smith_black_iron
+  FAF_Black_Iron_Shovel:
+    custom-id: bms_processed_faf_black_iron_shovel
+    name: '&8Black Iron Shovel'
+    sell-price: 1580
+    group: smith_black_iron
+  FAF_Black_Iron_Sword:
+    custom-id: bms_processed_faf_black_iron_sword
+    name: '&8Black Iron Sword'
+    sell-price: 1580
+    group: smith_black_iron
+  FAF_Black_Iron_Chestplate:
+    custom-id: bms_processed_faf_black_iron_chestplate
+    name: '&8Black Iron Chestplate'
+    sell-price: 1800
+    group: smith_black_iron
+  FAF_Black_Iron_Leggings:
+    custom-id: bms_processed_faf_black_iron_leggings
+    name: '&8Black Iron Leggings'
+    sell-price: 1730
+    group: smith_black_iron
+  FAF_Black_Iron_Boots:
+    custom-id: bms_processed_faf_black_iron_boots
+    name: '&8Black Iron Boots'
+    sell-price: 1500
+    group: smith_black_iron
+  FAF_Jade_Axe:
+    custom-id: bms_processed_faf_jade_axe
+    name: '&bJade Axe'
+    sell-price: 280
+    group: smith_jade
+  FAF_Jade_Scythe:
+    custom-id: bms_processed_faf_jade_scythe
+    name: '&bJade Scythe'
+    sell-price: 280
+    group: smith_jade
+  FAF_Jade_FishingRod:
+    custom-id: bms_processed_faf_jade_fishingrod
+    name: '&bJade Fishing Rod'
+    sell-price: 280
+    group: smith_jade
+  FAF_Jade_Helmet:
+    custom-id: bms_processed_faf_jade_helmet
+    name: '&bJade Helmet'
+    sell-price: 280
+    group: smith_jade
+  FAF_Jade_Hoe:
+    custom-id: bms_processed_faf_jade_hoe
+    name: '&bJade Hoe'
+    sell-price: 280
+    group: smith_jade
+  FAF_Jade_Pickaxe:
+    custom-id: bms_processed_faf_jade_pickaxe
+    name: '&bJade Pickaxe'
+    sell-price: 280
+    group: smith_jade
+  FAF_Jade_Shovel:
+    custom-id: bms_processed_faf_jade_shovel
+    name: '&bJade Shovel'
+    sell-price: 280
+    group: smith_jade
+  FAF_Jade_Shield:
+    custom-id: bms_processed_faf_jade_shield
+    name: '&bJade Shield'
+    sell-price: 290
+    group: smith_jade
+  FAF_Jade_Chestplate:
+    custom-id: bms_processed_faf_jade_chestplate
+    name: '&bJade Chestplate'
+    sell-price: 320
+    group: smith_jade
+  FAF_Jade_Leggings:
+    custom-id: bms_processed_faf_jade_leggings
+    name: '&bJade Leggings'
+    sell-price: 300
+    group: smith_jade
+  FAF_Jade_Boots:
+    custom-id: bms_processed_faf_jade_boots
+    name: '&bJade Boots'
+    sell-price: 260
+    group: smith_jade
+  FAF_Knight_Axe:
+    custom-id: bms_processed_faf_knight_axe
+    name: '&eKnight Axe'
+    sell-price: 1420
+    group: smith_knight
+  FAF_Knight_Bow:
+    custom-id: bms_processed_faf_knight_bow
+    name: '&eKnight BOW'
+    sell-price: 1420
+    group: smith_knight
+  FAF_Knight_Hammer:
+    custom-id: bms_processed_faf_knight_hammer
+    name: '&eKnight Hammer'
+    sell-price: 1420
+    group: smith_knight
+  FAF_Knight_Helmet:
+    custom-id: bms_processed_faf_knight_helmet
+    name: '&eKnight Helmet'
+    sell-price: 1420
+    group: smith_knight
+  FAF_Knight_Trident:
+    custom-id: bms_processed_faf_knight_trident
+    name: '&eKnight Trident'
+    sell-price: 1420
+    group: smith_knight
+  FAF_Knight_Spear:
+    custom-id: bms_processed_faf_knight_spear
+    name: '&eKnight Spear'
+    sell-price: 1420
+    group: smith_knight
+  FAF_Knight_Sword:
+    custom-id: bms_processed_faf_knight_sword
+    name: '&eKnight Sword'
+    sell-price: 1420
+    group: smith_knight
+  FAF_Knight_Shield:
+    custom-id: bms_processed_faf_knight_shield
+    name: '&eKnight Shield'
+    sell-price: 1490
+    group: smith_knight
+  FAF_Knight_Chestplate:
+    custom-id: bms_processed_faf_knight_chestplate
+    name: '&eKnight Chestplate'
+    sell-price: 1620
+    group: smith_knight
+  FAF_Knight_Leggings:
+    custom-id: bms_processed_faf_knight_leggings
+    name: '&eKnight Leggings'
+    sell-price: 1560
+    group: smith_knight
+  FAF_Knight_Boots:
+    custom-id: bms_processed_faf_knight_boots
+    name: '&eKnight Boots'
+    sell-price: 1350
+    group: smith_knight
+  FAF_Steel_Crossbow:
+    custom-id: bms_processed_faf_steel_crossbow
+    name: '&eSteel Crossbow'
+    sell-price: 140
+    group: smith_steel
+  FAF_Steel_Bow:
+    custom-id: bms_processed_faf_steel_bow
+    name: '&eSteel BOW'
+    sell-price: 140
+    group: smith_steel
+  FAF_Steel_Hoe:
+    custom-id: bms_processed_faf_steel_hoe
+    name: '&eSteel Hoe'
+    sell-price: 140
+    group: smith_steel
+  FAF_Steel_Helmet:
+    custom-id: bms_processed_faf_steel_helmet
+    name: '&eSteel Helmet'
+    sell-price: 140
+    group: smith_steel
+  FAF_Steel_Trident:
+    custom-id: bms_processed_faf_steel_trident
+    name: '&eSteel Trident'
+    sell-price: 140
+    group: smith_steel
+  FAF_Steel_Scythe:
+    custom-id: bms_processed_faf_steel_scythe
+    name: '&eSteel Scythe'
+    sell-price: 140
+    group: smith_steel
+  FAF_Steel_Katana:
+    custom-id: bms_processed_faf_steel_katana
+    name: '&eSteel Katana'
+    sell-price: 140
+    group: smith_steel
+  FAF_Steel_Shovel:
+    custom-id: bms_processed_faf_steel_shovel
+    name: '&eSteel Shovel'
+    sell-price: 140
+    group: smith_steel
+  FAF_Steel_Chestplate:
+    custom-id: bms_processed_faf_steel_chestplate
+    name: '&eSteel Chestplate'
+    sell-price: 160
+    group: smith_steel
+  FAF_Steel_Leggings:
+    custom-id: bms_processed_faf_steel_leggings
+    name: '&eSteel Leggings'
+    sell-price: 150
+    group: smith_steel
+  FAF_Steel_Boots:
+    custom-id: bms_processed_faf_steel_boots
+    name: '&eSteel Boots'
+    sell-price: 130
+    group: smith_steel
+  FAF_Topaz_Sword:
+    custom-id: bms_processed_faf_topaz_sword
+    name: '&eTopaz Sword'
+    sell-price: 260
+    group: smith_topaz

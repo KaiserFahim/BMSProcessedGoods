@@ -1,0 +1,23 @@
+{
+  "name": "BMSProcessedGoods",
+  "repo": "BMSProcessedGoods",
+  "version": "1.0.0",
+  "live": true,
+  "artifact": "artifacts/BMSProcessedGoods-1.0.0.jar",
+  "sha256": "8c8d8ae11a85bc457721dd5ee98ab6782f160ace7f6b42aaa8edc8df63f2834e",
+  "source_root": null,
+  "source_files": [
+    {
+      "class": "bms/processed/BMSProcessedGoods",
+      "source": "G:\\CodexWork\\processed-food-selling-20261128\\BMSProcessedGoods.java",
+      "sha256": "fdc0c3f44f438152b4577275b2eb4e5c8f54c9736ce0cc001f9191f5acc97306",
+      "alternatives": []
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "G:\\CodexWork\\processed-food-selling-20261128\\BMSProcessedGoods-1.0.0.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}
