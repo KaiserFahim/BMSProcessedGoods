@@ -1,12 +1,21 @@
-# BMSProcessedGoods archive
+# BMSProcessedGoods
 
-Captured 5 December 2026 from the BMS project files and the installed BMS New plugin.
+Source-built integration between PixelProfiler's regular shop and SellGUI. `/sellall` and `/sellgui` quote the regular shop's live sell price, preserving exact Mythic/custom item identities, per-item quantities, and vanilla-item rejection. Named `minecraft:item_model` items must not be mistaken for their plain base material.
 
-- Plugin version: 1.0.0
-- Exact artifact SHA-256: `8c8d8ae11a85bc457721dd5ee98ab6782f160ace7f6b42aaa8edc8df63f2834e`
-- Source files located: 1
-- Source/build equivalence: not established by this archive operation.
+## Build
 
-Start with `ARCHIVE-MANIFEST.json`, `CHAT-CONTEXT.md`, the original README/build files when present, and `src/`. `source-history/` preserves differing source variants; it is not a compilation input. `recovery-scripts/` retains relevant historical patches. Review paths and supply local dependencies before running scripts.
+Requires Java 21+ and Maven: `mvn verify`. The build uses the public Paper API only. PixelProfiler, MythicMobs and SellGUI are runtime dependencies; their private source/JARs are not copied into this repository or shaded into the artifact.
 
-The archived live JAR is the authoritative installed build. Recovered source may predate bytecode patches; do not replace the server JAR without rebuilding and testing. Runtime databases, player records, credentials, worlds and downloaded commercial dependency JARs are excluded. Existing licenses and notices continue to apply; private storage does not grant an open-source license.
+Output: `target/BMSProcessedGoods-1.0.1-rc.1.jar`. Replace the old BMSProcessedGoods JAR, keep the existing product config, and restart. Back up the existing JAR/config first. PixelProfiler's API is resolved through its plugin classloader at runtime.
+
+## Administration
+
+- `/bmsgoodsadmin sync`: register exact current Mythic product templates, then reload the shop.
+- `/bmsgoodsadmin audit`: check configured product identities, native shop prices, SellGUI prices and stacked quantities without modifying player inventory or balances.
+- `/bmsgoodsadmin verifyprices`: compare effective buy/sell quotes with all configured prices, regular shop sell quotes with SellGUI/sellall quotes, and premium/key stock bounds. Current BMS deployment expects premium counters of 100 and key counters of 1000.
+
+The build workflow tests and uploads review artifacts. It never publishes releases automatically. Candidate release assets remain in a draft until reviewed.
+
+## Archive provenance
+
+The original 5 December archive, manifest, source history and recovery scripts remain available for provenance. The historical installed JAR and recovered source were not previously build-equivalent; this update introduces a reproducible source build and checked-in regression/runtime verification.
