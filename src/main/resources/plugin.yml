@@ -1,5 +1,5 @@
 name: BMSProcessedGoods
-version: 1.0.0
+version: ${project.version}
 main: bms.processed.BMSProcessedGoods
 api-version: '26.2'
 depend:
